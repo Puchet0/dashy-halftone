@@ -3,8 +3,8 @@
 
 > **Halftone edition** — fork de Dashy con el tema `halftone`: papel `#f4f3ef`, tinta `#0e0e0e`, hairline `#dcd9d1`, botones píldora y circular, Inter Tight + Geist Mono. Viene activado por defecto en `user-data/conf.yml` (`appConfig.theme: halftone`).
 >
-> - Dev: `yarn install && yarn dev` → `http://localhost:5173` (o `yarn dev --port 4000`)
-> - Build + servir: `yarn build && yarn start` → `http://localhost:8080`
+> - Dev (LAN): `yarn install && yarn dev` → `http://<IP-del-servidor>:8080` (Vite ya escucha en `0.0.0.0`)
+> - Build + servir: `yarn build && yarn start` → `http://<IP-del-servidor>:8080`
 > - Spec de diseño y tokens: [docs/halftone-theme.md](./docs/halftone-theme.md)
 > - Volver al Dashy original: cambia `appConfig.theme` en `user-data/conf.yml`
 
