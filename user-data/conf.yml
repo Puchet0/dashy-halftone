@@ -1,61 +1,187 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/Lissy93/dashy/master/src/utils/config/ConfigSchema.json
 ---
-# Page meta info, like heading, footer text and nav links
 pageInfo:
-  title: Dashy
-  description: Welcome to your new dashboard!
-  navLinks:
-  - title: GitHub
-    path: https://github.com/Lissy93/dashy
-  - title: Documentation
-    path: https://dashy.to/docs
-
-# Optional app settings and configuration
+  title: Puchet Home
+  description: Servicios LAN + Tailscale
+  footerText: LAN primero, VPN como respaldo
 appConfig:
   theme: halftone
-
-# Main content - An array of sections, each containing an array of items
+  layout: horizontal
+  iconSize: medium
+  statusCheck: true
+  statusCheckInterval: 0
+  statusCheckAcceptCodes: 200,204,301,302,307,401,403,404
+  defaultOpeningMethod: newtab
+  hideComponents:
+    hideSplashScreen: true
+    hideFooter: false
+  webSearch:
+    searchEngine: duckduckgo
+  enableFontAwesome: true
+  showSplashScreen: false
 sections:
-  - name: Getting Started
-    icon: fas fa-rocket
-    items:
-      - title: GitHub
-        description: Source Code, Issues and Pull Requests
-        url: https://github.com/lissy93/dashy
-        icon: si-github
-      - title: Docs
-        description: Configuring & Usage Documentation
-        provider: Dashy.to
-        icon: far fa-book
-        url: https://dashy.to/docs
-
-  - name: Support Dashy
-    icon: fas fa-heart
-    displayData:
-      itemSize: large
-    widgets:
-      - type: image
-        label: Dashy is made possible thanks to our awesome sponsors
-        options:
-          imagePath: https://readme-contribs.as93.net/sponsors/lissy93?perRow=5&shape=squircle
-    items:
-      - title: Sponsor
-        url: https://github.com/sponsors/lissy93
-        description: Sponsor @Lissy93 on GitHub to support with ongoing development of Dashy
-        icon: 🩷
-
-  - name: Latest Updates
-    icon: fas fa-code-branch
-    items:
-      - title: Releases
-        url: https://github.com/Lissy93/dashy/releases
-        description: Release notes and changelog
-        icon: fas fa-tag
-      - title: Report an Issue
-        url: https://github.com/Lissy93/dashy/issues/new/choose
-        description: Bugs, feature requests and questions
-        icon: fas fa-bug
-      - title: Halftone Theme Spec
-        url: https://github.com/Puchet0/dashy-halftone/blob/master/docs/halftone-theme.md
-        description: Tokens, selectors and button rules for this fork
-        icon: fas fa-palette
+- name: Panel
+  icon: fas fa-sliders-h
+  items:
+  - title: Cloudflare
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cloudflare.png
+    url: https://dash.cloudflare.com/
+    localUrl: https://dash.cloudflare.com/
+    localUrlTimeout: 1200
+    description: DNS y túneles
+  - title: Coolify 105
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/coolify.png
+    url: http://100.97.16.127:8000
+    localUrl: http://192.168.1.205:8000
+    localUrlTimeout: 1200
+    description: 192.168.1.205
+  - title: Coolify Lautaro
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/coolify.png
+    url: http://100.96.218.97:8000
+    localUrl: http://192.168.1.207:8000
+    localUrlTimeout: 1200
+    description: 192.168.1.207
+  - title: Coolify Caro
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/coolify.png
+    url: http://100.115.10.29:8000
+    localUrl: http://192.168.1.225:8000
+    localUrlTimeout: 1200
+    description: 192.168.1.225
+  - title: CloudCLI
+    icon: fas fa-terminal
+    url: http://100.96.218.97:3001
+    localUrl: http://192.168.1.207:3001
+    localUrlTimeout: 1200
+    description: CLI web en 207
+  - title: Claude Code
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/code-server.png
+    url: https://claudecode.puchet.dpdns.org/?folder=/home/puchet/Proyectos
+    localUrl: http://192.168.1.207:5031/?folder=/home/puchet/Proyectos
+    localUrlTimeout: 1200
+    description: code-server con Claude Code
+  - title: AltKeeper
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/apple.png
+    url: http://100.97.16.127:8787
+    localUrl: http://192.168.1.205:8787
+    localUrlTimeout: 1200
+    description: Firma iOS (PIN)
+    statusCheckAcceptCodes: 200,401
+  - title: Uptime Kuma
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/uptime-kuma.png
+    url: http://100.74.70.9:3029
+    localUrl: http://100.74.70.9:3029
+    localUrlTimeout: 1200
+    description: Oracle · solo VPN
+    statusCheckAcceptCodes: 200,302
+  - title: Proxmox pve
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/proxmox.png
+    url: https://192.168.1.100:8006
+    localUrl: https://192.168.1.100:8006
+    localUrlTimeout: 1200
+    description: Hipervisor · sólo LAN
+    statusCheckAllowInsecure: true
+    statusCheckAcceptCodes: '200'
+  - title: Proxmox Caro
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/proxmox.png
+    url: https://192.168.1.114:8006
+    localUrl: https://192.168.1.114:8006
+    localUrlTimeout: 1200
+    description: Hipervisor · sólo LAN
+    statusCheckAllowInsecure: true
+    statusCheckAcceptCodes: '200'
+- name: Media
+  icon: fas fa-film
+  items:
+  - title: Jellyfin
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jellyfin.png
+    url: http://100.97.16.127:8096
+    localUrl: http://192.168.1.203:8096
+    localUrlTimeout: 1200
+    description: Puchflix · puente por el 205
+  - title: Puchflix Anime
+    icon: fas fa-terminal
+    url: https://puchflix-anime.puchet.dpdns.org
+    localUrl: https://puchflix-anime.puchet.dpdns.org
+    localUrlTimeout: 1200
+  - title: Jellyseerr
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jellyseerr.png
+    url: http://100.90.229.124:5055
+    localUrl: http://192.168.1.200:5055
+    localUrlTimeout: 1200
+  - title: Sonarr
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/sonarr.png
+    url: http://100.90.229.124:8989
+    localUrl: http://192.168.1.200:8989
+    localUrlTimeout: 1200
+  - title: Radarr
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/radarr.png
+    url: http://100.90.229.124:7878
+    localUrl: http://192.168.1.200:7878
+    localUrlTimeout: 1200
+  - title: Prowlarr
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/prowlarr.png
+    url: http://100.90.229.124:9696
+    localUrl: http://192.168.1.200:9696
+    localUrlTimeout: 1200
+  - title: qBittorrent
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/qbittorrent.png
+    url: http://100.90.229.124:8181
+    localUrl: http://192.168.1.200:8181
+    localUrlTimeout: 1200
+  - title: AriaNg
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ariang.png
+    url: http://100.90.229.124:6880
+    localUrl: http://192.168.1.200:6880
+    localUrlTimeout: 1200
+  - title: Immich
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/immich.png
+    url: http://100.90.229.124:2283
+    localUrl: http://192.168.1.200:2283
+    localUrlTimeout: 1200
+    description: Fotos
+- name: Apps
+  icon: fas fa-cubes
+  items:
+  - title: Mailflare
+    icon: fas fa-envelope
+    url: https://mailflare.puchet2013.workers.dev/
+    localUrl: https://mailflare.puchet2013.workers.dev/
+    localUrlTimeout: 1200
+    description: Correo
+  - title: Project Cars
+    icon: https://projectcars.uruweb.org/icon-192.png
+    url: https://projectcars.uruweb.org/
+    localUrl: https://projectcars.uruweb.org/
+    localUrlTimeout: 1200
+  - title: Joplin
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/joplin.png
+    url: https://notas.puchet.dpdns.org
+    localUrl: https://notas.puchet.dpdns.org
+    localUrlTimeout: 1200
+    description: Notas
+    statusCheckAcceptCodes: 200,302,307
+  - title: Directus
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/directus.png
+    url: http://100.97.16.127:8055
+    localUrl: http://192.168.1.205:8055
+    localUrlTimeout: 1200
+  - title: NPM Caro
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nginx-proxy-manager.png
+    url: http://100.115.10.29:85
+    localUrl: http://192.168.1.225:85
+    localUrlTimeout: 1200
+    description: Nginx Proxy Manager
+- name: Casa
+  icon: fas fa-home
+  items:
+  - title: CasaOS
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/casaos.png
+    url: http://100.90.229.124:82
+    localUrl: http://192.168.1.200:82
+    localUrlTimeout: 1200
+    description: Panel del NAS
+  - title: Home Assistant
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/home-assistant.png
+    url: http://100.90.229.124:8123
+    localUrl: http://192.168.1.200:8123
+    localUrlTimeout: 1200
