@@ -8,6 +8,8 @@
 > - Spec de diseño y tokens: [docs/halftone-theme.md](./docs/halftone-theme.md)
 > - Volver al Dashy original: cambia `appConfig.theme` en `user-data/conf.yml`
 
+![Halftone theme preview](./docs/halftone-preview.png)
+
 <p align="center">
   <i>The most customizable dashboard for self-hosters</i><br>
   <b>Dashy is the homepage for your homelab</b>

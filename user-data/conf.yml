@@ -46,14 +46,16 @@ sections:
 
   - name: Latest Updates
     icon: fas fa-code-branch
-    displayData:
-      cols: 1
-      rows: 3
-      cutToHeight: true
-    widgets:
-      - type: rss-feed
-        useProxy: true
-        options:
-          rssUrl: https://github.com/lissy93/dashy/releases.atom
-          parseLocally: true
-          limit: 5
+    items:
+      - title: Releases
+        url: https://github.com/Lissy93/dashy/releases
+        description: Release notes and changelog
+        icon: fas fa-tag
+      - title: Report an Issue
+        url: https://github.com/Lissy93/dashy/issues/new/choose
+        description: Bugs, feature requests and questions
+        icon: fas fa-bug
+      - title: Halftone Theme Spec
+        url: https://github.com/Puchet0/dashy-halftone/blob/master/docs/halftone-theme.md
+        description: Tokens, selectors and button rules for this fork
+        icon: fas fa-palette
