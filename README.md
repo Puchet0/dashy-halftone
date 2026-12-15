@@ -1,5 +1,13 @@
 
 <h1 align="center">Dashy</h1>
+
+> **Halftone edition** — fork de Dashy con el tema `halftone`: papel `#f4f3ef`, tinta `#0e0e0e`, hairline `#dcd9d1`, botones píldora y circular, Inter Tight + Geist Mono. Viene activado por defecto en `user-data/conf.yml` (`appConfig.theme: halftone`).
+>
+> - Dev: `yarn install && yarn dev` → `http://localhost:5173` (o `yarn dev --port 4000`)
+> - Build + servir: `yarn build && yarn start` → `http://localhost:8080`
+> - Spec de diseño y tokens: [docs/halftone-theme.md](./docs/halftone-theme.md)
+> - Volver al Dashy original: cambia `appConfig.theme` en `user-data/conf.yml`
+
 <p align="center">
   <i>The most customizable dashboard for self-hosters</i><br>
   <b>Dashy is the homepage for your homelab</b>

@@ -12,7 +12,7 @@ pageInfo:
 
 # Optional app settings and configuration
 appConfig:
-  theme: colorful
+  theme: halftone
 
 # Main content - An array of sections, each containing an array of items
 sections:
@@ -43,8 +43,6 @@ sections:
         url: https://github.com/sponsors/lissy93
         description: Sponsor @Lissy93 on GitHub to support with ongoing development of Dashy
         icon: 🩷
-        color: '#ff78d1'
-        backgroundColor: '#c30c844a'
 
   - name: Latest Updates
     icon: fas fa-code-branch

@@ -69,6 +69,7 @@ const defaults = {
     'deep-ocean',
     'minimal-dark',
     'minimal-light',
+    'halftone',
     'thebe',
     'matrix',
     'matrix-red',
