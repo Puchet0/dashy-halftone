@@ -23,6 +23,12 @@ sections:
 - name: Panel
   icon: fas fa-sliders-h
   items:
+  - title: Hermes
+    icon: fas fa-robot
+    url: http://100.98.225.35:9120/
+    localUrl: http://192.168.1.201:9120/
+    localUrlTimeout: 1200
+    description: Agente · 192.168.1.201
   - title: Cloudflare
     icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cloudflare.png
     url: https://dash.cloudflare.com/
@@ -130,8 +136,8 @@ sections:
     localUrlTimeout: 1200
   - title: AriaNg
     icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ariang.png
-    url: http://100.90.229.124:6880
-    localUrl: http://192.168.1.200:6880
+    url: 'http://100.90.229.124:6880/#!/settings/rpc/set/http/100.90.229.124/6800/jsonrpc/cmNwYXJpYTJwdWNoZXQyMDI2'
+    localUrl: 'http://192.168.1.200:6880/#!/settings/rpc/set/http/192.168.1.200/6800/jsonrpc/cmNwYXJpYTJwdWNoZXQyMDI2'
     localUrlTimeout: 1200
   - title: Immich
     icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/immich.png
